@@ -33,6 +33,11 @@ public class Ejemplo011 {
         boolean[] arreglo5 = new boolean[5];
         
         int tamanio = arreglo1.length;
+        /*
+        Esa línea guarda en una variable entera del numero de elementos que 
+        tiene el arreglo.
+        */
+        
         System.out.printf("%d\\n", tamanio);
     }
 
