@@ -28,7 +28,8 @@ public class Ejemplo042 {
             suma = suma + arreglo1[i];
             acumulador = String.format("%sSubíndice o Índice %d, "
                     + "con valor %d\n", 
-                    acumulador,i, arreglo1[i]);
+                    acumulador,i, arreglo1[i]); 
+            
         }
         acumulador = String.format("%sLa suma total es: %d\n", 
                 acumulador, suma);
@@ -38,7 +39,11 @@ public class Ejemplo042 {
             double promedio = (double) suma / arreglo1.length;
             acumulador = String.format("%sLa suma total es: %d\n"
         + "El promedio es: %.2f\n",
-        acumulador, suma, promedio);
+        acumulador, suma, promedio); 
+            /* 
+            convierte temporalmente el valor de suma de int a double para
+             que la división conserve los decimales.
+            */
             System.out.printf("%s\n",
         acumulador);
 
