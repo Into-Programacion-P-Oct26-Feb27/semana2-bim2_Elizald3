@@ -36,9 +36,9 @@ public class Ejemplo044 {
              valor= entrada.nextInt(); 
              if (valor < 18 || valor > 60);
              valor = 17;
+             
              arreglo1[i] = valor; 
-             
-             
+            
          }
         
         for (int i = 0; i < arreglo1.length; i++) {
